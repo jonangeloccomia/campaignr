@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Yana's 3rd gift",
-  description: "A note about your 3rd gift.",
+  title: "Yana's gift",
+  description: "A note about your gift.",
   robots: { index: false, follow: false },
 };
 
@@ -15,7 +15,7 @@ export default function GiftPage() {
           🎁
         </p>
         <h1 className="mt-4 text-3xl font-bold text-rose-600">
-          Your 3rd gift
+          Your gift
         </h1>
         <p className="mt-4 text-xl leading-relaxed text-rose-900">
           Psst… go ask Jolo, &ldquo;Where is my gift?&rdquo; 💗

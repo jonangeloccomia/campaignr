@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 
 const links = [
   { href: "/yana/letter", label: "Your letter", icon: "💌" },
-  { href: "/yana/calculator", label: "Pink calculator", icon: "🧮" },
-  { href: "/yana/gift", label: "3rd gift", icon: "🎁" },
+  { href: "/yana/calculator", label: "Your calculator", icon: "🧮" },
+  { href: "/yana/gift", label: "Your gift", icon: "🎁" },
 ];
 
 const flakes = Array.from({ length: 28 }, (_, i) => ({
